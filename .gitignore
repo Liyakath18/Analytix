@@ -1,16 +1,35 @@
+
+# Python virtual environment
 venv/
 .venv/
+
+# Python cache files
 __pycache__/
 *.py[cod]
+*$py.class
+
+# Original backend backup
 app_backup.py
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Local test datasets
 test_files/
+
+# Local uploads and generated files
 uploads/
+
+# Logs
 *.log
+
+# Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# IDE settings
 .vscode/
 .idea/

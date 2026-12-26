@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytix | Retail Analytics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h1>Analytix</h1>
+                <p>Retail Analytics Dashboard</p>
+            </div>
+        </header>
+
+
+        <!-- CSV Upload Section -->
+        <section class="upload-section">
+
+            <h2>Upload Sales Data</h2>
+
+            <p>Upload your CSV file to generate retail insights.</p>
+
+            <div class="upload-box">
+
+                <input
+                    type="file"
+                    id="csvFile"
+                    accept=".csv"
+                >
+
+                <button id="uploadBtn">
+                    Upload & Analyze
+                </button>
+
+            </div>
+
+            <p id="uploadStatus"></p>
+
+        </section>
+
+
+        <!-- Analytics Overview -->
+        <section class="analytics-section">
+
+            <h2>Analytics Overview</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <h3>Total Revenue</h3>
+                    <p id="totalRevenue">--</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Units Sold</h3>
+                    <p id="totalOrders">--</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Average Product Price</h3>
+                    <p id="averagePrice">--</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Best Performing Product</h3>
+                    <p id="bestProduct">--</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Four Analytics Charts -->
+        <section class="charts-section" id="analyticsDashboard">
+
+            <h2>Sales Performance</h2>
+
+            <div class="charts-grid">
+
+                <div class="chart-card">
+                    <h3>Revenue by Product</h3>
+                    <canvas id="revenueChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Quantity by Product</h3>
+                    <canvas id="quantityChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Revenue Distribution by Product</h3>
+
+                    <div class="doughnut-container">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Average Selling Price by Product</h3>
+                    <canvas id="averagePriceChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Application JavaScript -->
+<script src="app.js"></script>
+
+</body>
+</html>
